@@ -1,0 +1,40 @@
+.heading{
+    font-size: 50px;
+    width: 100%;
+    margin: 0px;
+    font-family: "Dancing Script", cursive;
+    font-weight: 6767;
+}
+.note{
+    font-size: 23px;
+    color: black;
+}
+.body{
+    background-size: cover;
+}
+.div_speed{
+    float: left;
+}
+.div_speed_img{
+    width: 200px;
+    border-radius:100px ;
+}
+#speed,#vol{
+    font-size: 23px;
+    margin: 15px;
+}
+.div_vol{
+    float: right;
+}
+.div_vol_img{
+    width: 200px;
+    border-radius: 100px;
+}
+.play_button, .stop_button, .pause_button{
+    width: 130px;
+    font-size: 25px;
+}
+canvas{
+    border: 5px solid white;
+    border-radius: 20px;
+}
